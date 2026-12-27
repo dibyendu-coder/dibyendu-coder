@@ -16,7 +16,7 @@ I also build websites for clients. When I'm not working on something, I'm probab
 
 # Featured Projects:
 1. VibeGuard : https://github.com/dibyendu-coder/VibeGuard
-2. BhashaBridge : https://github.com/dibyendu-coder/BhashaBridge
+2. DevRecall : https://github.com/dibyendu-coder/DevRecall
 # 📊 GitHub Stats:
 <p align="center">
   <img
